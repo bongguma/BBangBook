@@ -1,4 +1,4 @@
-import 'enum/flavor.dart';
+import '../enum/flavor/flavor.dart';
 
 /// 앱의 환경 설정을 관리하는 클래스
 class Environment {
