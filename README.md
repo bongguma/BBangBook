@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 # BBangBook
-=======
-# test_project
 
 A new Flutter project.
 
@@ -30,4 +27,4 @@ the `lib/src/localization` directory.
 
 To support additional languages, please visit the tutorial on
 [Internationalizing Flutter apps](https://flutter.dev/to/internationalization).
->>>>>>> e611d5f (flavor + firebase analytics / crashlytics + monorepo)
+
