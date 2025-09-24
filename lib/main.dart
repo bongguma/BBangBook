@@ -1,9 +1,8 @@
+import 'package:core/core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'src/app.dart';
-import 'src/config/environment.dart';
-import 'src/config/firebase/firebase_config.dart';
 import 'src/settings/settings_controller.dart';
 import 'src/settings/settings_service.dart';
 

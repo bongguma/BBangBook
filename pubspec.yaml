@@ -1,5 +1,5 @@
-name: test_project
-description: "A new Flutter project."
+name: BBangBook
+description: "BBangBook"
 
 # Prevent accidental publishing to pub.dev.
 publish_to: 'none'
@@ -14,11 +14,11 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  
-  firebase_analytics: ^12.0.1
-  firebase_core: ^4.1.0
-  firebase_auth: ^6.0.2
-  firebase_crashlytics: ^5.0.1
+
+  core:
+    path: packages/core
+  screen:
+    path: packages/screen
 
 dev_dependencies:
   flutter_test:
