@@ -1,0 +1,4 @@
+#include "Generated.xcconfig"
+
+// Prod flavor configuration
+APP_FLAVOR=prod

@@ -1,0 +1,18 @@
+name: test_project
+
+packages:
+  - packages/**
+ide:
+  intellij: false
+  vscode:
+    useWorkspaces: true
+scripts:
+  # Install: flutter pub get
+  install:
+    description: "Install all the dependencies"
+    run: flutter pub get && melos exec -c 2 -- "flutter pub get"
+
+  # Format: All
+  format:
+    description: "Format all the files"
+    run: fvm exec melos exec -c 2 -- "dart fix --apply && dart format ."
