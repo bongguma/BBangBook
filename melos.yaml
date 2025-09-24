@@ -1,4 +1,4 @@
-name: test_project
+name: BBangBook
 
 packages:
   - packages/**
@@ -7,10 +7,10 @@ ide:
   vscode:
     useWorkspaces: true
 scripts:
-  # Install: flutter pub get
-  install:
-    description: "Install all the dependencies"
-    run: flutter pub get && melos exec -c 2 -- "flutter pub get"
+  # pub: flutter pub get
+  pub:
+    description: "Run pub get all the dependencies"
+    run: fvm flutter pub get && fvm melos exec -c 2 -- "flutter pub get"
 
   # Format: All
   format:
