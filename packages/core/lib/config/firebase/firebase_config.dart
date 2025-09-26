@@ -2,7 +2,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 
-import 'firebase_options.dart';
+import 'options/firebase_options.dart';
 
 /// Firebase 초기화 및 설정 담당
 class FirebaseConfig {
@@ -26,28 +26,9 @@ class FirebaseConfig {
   /// Crashlytics 초기화 및 에러 핸들링 설정
   static Future<void> _initializeCrashlytics() async {
     try {
-      // 개발 환경에서는 Crashlytics 데이터 수집 비활성화
-      if (kDebugMode) {
-        await FirebaseCrashlytics.instance
-            .setCrashlyticsCollectionEnabled(false);
-        debugPrint('🔧 Crashlytics disabled in debug mode');
-
-        // 개발 환경에서는 Flutter 기본 에러 핸들링 사용
-        FlutterError.onError = FlutterError.presentError;
-
-        // Dart 에러는 콘솔에만 출력
-        PlatformDispatcher.instance.onError = (error, stack) {
-          debugPrint('❌ Dart Error: $error');
-          debugPrint('📍 Stack trace: $stack');
-          return true;
-        };
-
-        return;
-      }
-
-      // 프로덕션 환경에서는 Crashlytics 활성화
+      // 어떤 환경에서도 Crashlytics 활성화
       await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(true);
-      debugPrint('🚨 Crashlytics enabled for production');
+      debugPrint('🚨 Crashlytics enabled');
 
       // Flutter 에러 핸들링
       FlutterError.onError = (errorDetails) {

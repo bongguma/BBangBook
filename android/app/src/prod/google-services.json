@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "459779157563",
+    "project_id": "bbangbook-d0f10",
+    "storage_bucket": "bbangbook-d0f10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459779157563:android:7d46a7b0ffe0eaeac7b61e",
+        "android_client_info": {
+          "package_name": "com.bbangbook.bbangbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc9zpUSkXWgb7Kv_Xib2Y6AOm5TS-Q3hg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:459779157563:android:f650d934715d8deec7b61e",
+        "android_client_info": {
+          "package_name": "com.example.test_project.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc9zpUSkXWgb7Kv_Xib2Y6AOm5TS-Q3hg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
