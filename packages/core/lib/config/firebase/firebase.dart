@@ -1,4 +1,4 @@
 library;
 
 export 'firebase_config.dart';
-export 'firebase_options.dart';
+export 'options/firebase_options.dart';

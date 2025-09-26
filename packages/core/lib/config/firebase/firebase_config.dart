@@ -2,7 +2,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 
-import 'firebase_options.dart';
+import 'options/firebase_options.dart';
 
 /// Firebase 초기화 및 설정 담당
 class FirebaseConfig {
@@ -28,7 +28,7 @@ class FirebaseConfig {
     try {
       // 어떤 환경에서도 Crashlytics 활성화
       await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(true);
-      debugPrint('🚨 Crashlytics enabled for production');
+      debugPrint('🚨 Crashlytics enabled');
 
       // Flutter 에러 핸들링
       FlutterError.onError = (errorDetails) {
